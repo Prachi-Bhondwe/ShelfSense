@@ -1,0 +1,16 @@
+# IntelliJ files
+.idea/
+*.iml
+
+# Maven build files
+target/
+
+# Compiled Java files
+*.class
+
+# Environment variables
+.env
+
+# Database credentials
+application.properties
+application.yml
