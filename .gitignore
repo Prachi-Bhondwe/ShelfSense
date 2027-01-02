@@ -14,3 +14,4 @@ target/
 # Database credentials
 application.properties
 application.yml
+db.properties
